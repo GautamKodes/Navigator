@@ -1,0 +1,7 @@
+path: /home/gautamk/dev/sih/dataset
+train: train/images
+val: val/images
+test: test/images
+
+nc: 9
+names: ['accessible sign', 'car', 'door', 'pillar', 'ramp', 'stairs', 'stand poster', 'trash bin', 'vase']

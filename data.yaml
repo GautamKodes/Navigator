@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 9
+names: ['accessible sign', 'car', 'door', 'pillar', 'ramp', 'stairs', 'stand poster', 'trash bin', 'vase']
+
+roboflow:
+  workspace: highlight-tfg2x
+  project: highlight-6rzyw
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/highlight-tfg2x/highlight-6rzyw/dataset/3

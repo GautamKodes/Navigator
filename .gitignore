@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches
+*.cache
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# YOLO training runs & output weights
+runs/
+*.pt
+
+# Large archives
+*.zip
+
+# System & IDE files
+.DS_Store
+.vscode/
+.idea/
